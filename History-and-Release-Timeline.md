@@ -16,7 +16,8 @@ Trivia: We use 3 as the leading number to denote that this is the 3rd incarnatio
 
  Version | Date       | Major Features 
 :--------|:-----------|:---------------
- 3.8     | unreleased | CMake build system
+ 3.8     | unreleased | TrueType Fonts support for text rendering
+||| CMake build system
 ||| SDL2.0 support on all platforms
 ||| Physically-Based Rendering
 ||| APNG support
