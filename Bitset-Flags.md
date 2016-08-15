@@ -4,25 +4,37 @@ When FS2 was written, it was (and still is) common practice to represent collect
 
 # Usage
 
-For any flagset, a set of flags needs to be defined. To facilitate this, the header globalincs/flagset.h defines a macro called "FLAG_LIST". It is used like this:  
-`    FLAG_LIST(Flag_List) {`  
-    `    Flag1,`  
-    `    Flag2,`  
-    `    NUM_VALUES`  
-    `}`  
+For any flagset, a set of flags needs to be defined. To facilitate this, the header globalincs/flagset.h defines a macro called "FLAG_LIST". It is used like this:
+```c++
+FLAG_LIST(Flag_List) {
+    Flag1,
+    Flag2,
+    NUM_VALUES
+}
+```
 Do note the last value: It is required for every flagset, and must always be the last value defined. This value should be used in cases where an invalid value is required (For example, when a flag change packet is sent during multiplayer, flags that aren't supposed to be set are set to the <flag list>::NUM_VALUES value).
 
 In order to use these flags, we then need to define a flagset variable. This is done like this:  
-`    flagset<Flag_List> flags;`  
+```c++
+flagset<Flag_List> flags;
+```
 
 To read the value of any flag, use the [] accessor, like this:  
-    `bool value = flags[Flag_List::Flag1];`  
+```c++
+bool value = flags[Flag_List::Flag1];
+```
 If multiple values have to be queried, you can use this:  
-`    bool value = flags[Flag_List::Flag1, Flag_List::Flag2]; // equivalent to value = flags[Flag_List::Flag1] || flags[Flag_List::Flag2]`  
+```c++
+bool value = flags[Flag_List::Flag1, Flag_List::Flag2]; // equivalent to value = flags[Flag_List::Flag1] || flags[Flag_List::Flag2]
+```
 
 To change a flag value, use the set and remove methods:  
-`flags.set(Flag_List::Flag1); // flags[Flag_List::Flag1] returns true`  
-`flags.remove(Flag_List::Flag2); // flags[Flag_List::Flag1] returns false`  
+```c++
+flags.set(Flag_List::Flag1); // flags[Flag_List::Flag1] returns true
+flags.remove(Flag_List::Flag2); // flags[Flag_List::Flag1] returns false
+```
 
 To clear a flag, use the reset method:  
-`flags.reset(); // All flag values report false`
+```c++
+flags.reset(); // All flag values report false
+```
