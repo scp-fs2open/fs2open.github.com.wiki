@@ -34,7 +34,7 @@ flags.set(Flag_List::Flag1); // flags[Flag_List::Flag1] returns true
 flags.remove(Flag_List::Flag2); // flags[Flag_List::Flag1] returns false
 ```
 
-To clear a flag, use the reset method:  
+To clear all flags in the flagset, use the reset method:  
 ```c++
 flags.reset(); // All flag values report false
 ```
