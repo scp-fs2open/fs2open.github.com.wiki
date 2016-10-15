@@ -1,10 +1,10 @@
 Before compiling FSO you need to install the required libraries. The exact names of the packages depend on your distribution. This list is not complete, please let us know which packages you needed if you compiled FSO on another distribution. This guide is aimed at people with less experience with compiling projects so if you already know how to do that you can probably skip a lot of these steps.
 
 ## Ubuntu (and derivatives)
-    apt-get install libopenal-dev libogg-dev libvorbis-dev build-essential cmake libsdl2-dev libtheora-dev libreadline6-dev libpng12-dev libjpeg62-dev liblua5.1-0-dev libjansson-dev
+    apt-get install libopenal-dev libogg-dev libvorbis-dev build-essential cmake libsdl2-dev libpng12-dev libjpeg62-dev liblua5.1-0-dev libjansson-dev libavcodec-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev
 
 ## Fedora (22+)
-    dnf install openal-devel libvorbis-devel gcc gcc-c++ cmake SDL2-devel libtheora-devel readline-devel compat-lua-devel libpng-devel libjpeg-devel jansson-devel libtool
+    dnf install openal-devel libvorbis-devel gcc gcc-c++ cmake SDL2-devel compat-lua-devel libpng-devel libjpeg-devel jansson-devel ffmpeg-devel
 
 # Compiling
 FSO uses CMake to generate the make files for compiling the project ([Ninja](https://ninja-build.org/) works as well). Open a terminal and navigate to the source code checkout:
