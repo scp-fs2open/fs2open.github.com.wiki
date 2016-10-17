@@ -38,6 +38,7 @@ The `toolchain-*.cmake` files contain rules for a family of compilers (e.g. Clan
 
 # Setting the project version
 The file `cmake/version.cmake` contains the default version numbers. These can be overwritten when configuring the project. For the revision there are two options:
+
 1. `FSO_VERSION_REVISION_STR` will specify a generic string for the revision, this can be set to the git hash.
 1. `FSO_VERSION_REVISION` requires an integer and can be set to the CI build number or the nightly build number.
 These version information will be used to set the name of the executable and also change a few things in the Windows resource files so the generated executables have the right version properties.
