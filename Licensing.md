@@ -11,10 +11,10 @@ This licence is not legally considered an Open Source licence, but is instead co
 This can cause confusion among those unfamiliar with the legalese, and most contributors end up releasing their contributions as unlicensed. It is ultimately the decision of the contributing coder to what their original works (not based on any of the existing source code by Volition) may be licensed under, so long as it respects the clauses of everyone else's licensing. **Contributors may not use a GPL licence on their original works in the FSO codebase**, since GPL requires _all_ of the sourcecode to be GPL'd.
 
 # Compatibility with Library Licences
-FSO's licence is generally pretty leniant for using libraries, so long as their license is compatable. Here are a number of common licences we've seen over the years:
+FSO's licence is generally pretty lenient for using libraries, so long as their license is compatible. Here are a number of common licences we've seen over the years:
 
 ## GPL
-The most restive of licences we've seen, our licence is not compatible with GPL since the original codebase is still property of Volition. This unfortunately means the libraries that are only available under GPL cannot be used in FSO in any form.
+The most restrictive of licences we've seen, our licence is not compatible with GPL since the original codebase is still property of Volition. This unfortunately means the libraries that are only available under GPL cannot be used in FSO in any form.
 
 ## LGPL
 The second most restrictive of licences, but unlike the GPL we _can_ use it. If FSO dynamically links to a library (.so, .dll) licensed under LGPL it is then considered to be a "work that uses the Library," and is allowed under LGPL's mandates. Statically linking is also possible as we do provide the source code of FSO right here on GitHub.
