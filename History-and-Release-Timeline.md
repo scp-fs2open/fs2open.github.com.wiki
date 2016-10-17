@@ -16,19 +16,19 @@ Trivia: We use 3 as the leading number to denote that this is the 3rd incarnatio
 
  Version | Date       | Major Features 
 :--------|:-----------|:---------------
- 3.8     | unreleased | Use OpenGL Core Profile for rendering
+| 3.8 | unreleased | FFmpeg for video & audio decoding, including support for H.264 encoded cutscenes
+||| Use OpenGL Core Profile for rendering
 ||| TrueType Fonts support for text rendering
-||| CMake build system
-||| SDL2.0 support on all platforms
-||| Physically-Based Rendering
-||| APNG support
-||| FFmpeg for video & audio decoding, including support for H.264 encoded cutscenes
 ||| Native particle generation system
 ||| Improved shield effects
 ||| FastDebug build option added (specifically for modders)
+||| CMake build system
 ||| Configuration (including pilot files) stored in OS native locations
 ||| Portable (or classic) configuration mode
 ||| Registry keys replaced with an ini file (Windows only)
+||| SDL2.0 support on all platforms
+||| Physically-Based Rendering
+||| APNG support
  3.7.4   | 2016/07/04 | Major graphics update including deferred lighting and shadows
 ||| Enhanced sound (up to 128 channels)
  3.7.2   | 2015/04/24 | MediaVPs 2014 support 
