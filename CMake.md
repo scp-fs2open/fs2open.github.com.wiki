@@ -6,6 +6,7 @@ The source files for the project are usually specified in the `CMakeLists.txt` f
 The `code` target is organized differently because it uses a lot of files. In the code directory there is a file called `source_groups.cmake` which contains multiple variables that store the file names. The special thing about this is that these variables are organized according to a folder structure (e.g. the files for the directory `ai` will be stored in the variable `file_root_ai`). This is used to create the folder structure inside IDEs such as Visual Studio. If you only want to add a file to an existing folder then you just need to find the right variable and add the file to it.
 
 If you want to add a new folder then you need to do three things:
+
 1 Add a variable with the right name and add the file names
 1 Add this variable to the `file_root` variable at the bottom of the file
 1 Add a `source_group` statement which specifies the folder path in IDEs. The syntax is pretty straight forward, just follow the already existing format.
