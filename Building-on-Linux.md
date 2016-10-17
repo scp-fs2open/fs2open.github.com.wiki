@@ -25,6 +25,10 @@ This will generate the Make files. If everything went well the last line in the 
 
     -- Build files have been written to: <build directory>
 
+If you want to compile a debug executable, run this cmake command:
+
+    cmake -DCMAKE_BUILD_TYPE=Debug -DFSO_FREESPACE_PATH=<fs2 path> ..
+
 Now you are finally ready to compile the executables. To speed up the build `make` you can use the `-j<N>` option where `<N>` equals the number of cores your CPU has:
 
     make -j<N> install
