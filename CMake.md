@@ -7,9 +7,9 @@ The `code` target is organized differently because it uses a lot of files. In th
 
 If you want to add a new folder then you need to do three things:
 
-    1 Add a variable with the right name and add the file names
-    1 Add this variable to the `file_root` variable at the bottom of the file
-    1 Add a `source_group` statement which specifies the folder path in IDEs. The syntax is pretty straight forward, just follow the already existing format.
+1. Add a variable with the right name and add the file names
+1. Add this variable to the `file_root` variable at the bottom of the file
+1. Add a `source_group` statement which specifies the folder path in IDEs. The syntax is pretty straight forward, just follow the already existing format.
 
 # Default files
 Default files are files that are embedded withing the executable so they don't need to exist in a mod. This is used for default table file or GLSL shaders. CMake changes how these files are handled and adds an automated process for including the files in the executable.
