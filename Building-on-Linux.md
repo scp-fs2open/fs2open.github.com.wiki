@@ -1,13 +1,5 @@
 Before compiling FSO you need to install the required libraries. The exact names of the packages depend on your distribution. This list is not complete, please let us know which packages you needed if you compiled FSO on another distribution. This guide is aimed at people with less experience with compiling projects so if you already know how to do that you can probably skip a lot of these steps.
 
-*** WARNING ***
-
-If you intend to redistribute the binaries you build, do NOT install these libs and instead let cmake download the prebuilt libs instead
-
-    libavcodec-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev
-
-*** WARNING ***
-
 ## Ubuntu (and derivatives)
     apt-get install libopenal-dev libogg-dev libvorbis-dev build-essential cmake libsdl2-dev libpng12-dev libjpeg62-dev liblua5.1-0-dev libjansson-dev libavcodec-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev
 
@@ -28,6 +20,15 @@ You are now able generate the Make file with CMake with a command similar to `cm
 
     cmake -DFSO_FREESPACE_PATH=<fs2 path> ..
 
+
+
+**WARNING**
+
+If you intend to redistribute the binaries you build, you must use the LGPL libraries of FFmpeg. We have prebuilt libraries for that which will be downloaded by CMake if the FFmpeg libraries aren't installed. You can force this by passing the `FFMPEG_USE_PRECOMPILED` option to CMake:
+
+    cmake <other options> -DFFMPEG_USE_PRECOMPILED=ON .
+
+**WARNING**
 
 This will generate the Make files. If everything went well the last line in the terminal should be
 
