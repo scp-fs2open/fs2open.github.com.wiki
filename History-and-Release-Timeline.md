@@ -31,6 +31,7 @@ Trivia: We use 3 as the leading number to denote that this is the 3rd incarnatio
 ||| APNG support
  3.7.4   | 2016/07/04 | Major graphics update including deferred lighting and shadows
 ||| Enhanced sound (up to 128 channels)
+||| "Tons" of bugfixes
  3.7.2   | 2015/04/24 | MediaVPs 2014 support 
 ||| Unstretched interface screens
 ||| Automatically non stretched HUD gauges and simpler modder options for placing HUD gauges
