@@ -7,7 +7,7 @@ Before compiling FSO you need to install the required libraries. The exact names
     dnf install openal-devel gcc gcc-c++ cmake SDL2-devel compat-lua-devel libpng-devel libjpeg-devel jansson-devel ffmpeg-devel
 
 # Compiling
-FSO uses CMake to generate the make files for compiling the project ([Ninja](https://ninja-build.org/) works as well). Open a terminal and navigate to the source code checkout:
+FSO uses CMake to generate the make files for compiling the project ([Ninja](https://ninja-build.org/) works as well, add ```-G Ninja``` to your cmake command). Open a terminal and navigate to the source code checkout:
 
     cd <source code dir>
 
