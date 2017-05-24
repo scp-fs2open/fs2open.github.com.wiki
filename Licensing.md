@@ -5,7 +5,7 @@ The FreeSpace Open source code is licensed under the following clause:
 
 This licence is not legally considered an Open Source licence, but is instead considered proprietary.
 
-#Licensing of Contributed Works
+# Licensing of Contributed Works
  All **_original_** source code of FreeSpace and its modifications are legal property of Volition. However, all **_new_** source code created by the SCP and contributors over the years are their respective property. 
 
 This can cause confusion among those unfamiliar with the legalese, and most contributors end up releasing their contributions as unlicensed. It is ultimately the decision of the contributing coder to what their original works (not based on any of the existing source code by Volition) may be licensed under, so long as it respects the clauses of everyone else's licensing. **Contributors may not use a GPL licence on their original works in the FSO codebase**, since GPL requires _all_ of the sourcecode to be GPL'd.
@@ -24,5 +24,5 @@ The drawback however is that the use of the library "must be prominently display
 ## BSD and MIT
 It should be possible to use libraries which are licensed under one of these two licences without restriction. BSD has a few restrictions, but nothing that will notably affect us.
 
-#DISCLAIMER
+# DISCLAIMER
 This document was written by coders and only exists to establish a set of guidelines. It is not legally binding or anything like that.
