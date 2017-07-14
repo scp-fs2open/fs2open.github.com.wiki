@@ -1,4 +1,4 @@
-##History##
+## History ##
 
 In 2002, Dave Baranec (one of the individuals who worked on FreeSpace 2), released the FreeSpace 2 source on the now-defunct Volition Watch (http://www.volitionwatch.com). 
 
