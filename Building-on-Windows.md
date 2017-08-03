@@ -6,7 +6,8 @@ Once you have installed CMake you need to start the CMake GUI. The command line 
 Fill in the location of the source directory in the first field. The second field specifies where the build files will be written to. Using the source directory as a build directory can lead to issues and FSO actively enforces a different build directory so you need to use another directory for that. Create a directory called `build` in the source code clone and point CMake to that directory. Click on `Configure` to start the procedure. A dialog box will pop up that want to know what generator to use. You must use the generator for your installed Visual Studio version here. CMake supports multiple platforms for each Visual Studio version. You can choose either 32-bit (no suffix) or 64-bit (has the `Win64` suffix). ARM is not supported by FSO.
 
 This is how the dialog should look now:
-![Initial CMake dialog](images/winCMake01.png)
+
+[[images/winCMake01.png]]
 
 Click `Finish` and wait until CMake is finished. If you get an error that looks like this
 ```
@@ -19,7 +20,8 @@ then you forgot to download the git submodules. You can do that by running the c
 CMake may show a warning about defaulting to the Release configuration. Ignore that since it's not relevant for Visual Studio.
 
 Once finished, the CMake window should look like this:
-![Finished CMake dialog](images/winCMake02.png)
+
+[[images/winCMake02.png]]
 
 Before generating the solution you can adjust some CMake variables to customize the generated solutions:
 * `CMAKE_INSTALL_PREFIX`: This variable controls where the installed binaries will be copied when the solution is installed. Set this to your FreeSpace 2 root directory.
@@ -32,14 +34,14 @@ If everything works CMake will say `Generating done` at the end of the output wi
 ## Compiling with Visual Studio
 Start Visual Studio and use the `Open Project / Solution` action for loading the generated solution. Navigate to the build directory you specified in the CMake GUI and select the `FS2_Open` solution. After a short while the Visual Studio window should look like this:
 
-![Initial Visual Studio configuration](images/winCMake03.png)
+[[images/winCMake03.png]]
 
 What you need to do now depends on what you indent to do with the generated solutions.
 
 ## I only want to compile a build
 If you followed the recommendation from above and set the `CMAKE_INSTALL_PREFIX` variable to your FreeSpace path then all you need to do is "install" the executables. First, select the configuration you want to build from the Configurations box:
 
-![Configuration selection](images/winCMake04.png)
+[[images/winCMake04.png]]
 
 You will see three configurations there:
 * `Debug`: This is only used for actually running the engine with a code debugger attached. Unless you want to find bugs in the engine you won't need this.
@@ -48,7 +50,7 @@ You will see three configurations there:
 
 After you selected the configuration, right click on the `INSTALL` target in the "CMakePredefinedTarget" folder and select `Build`:
 
-![INSTALL target](images/winCMake05.png)
+[[images/winCMake05.png]]
 
 This will start compiling the engine source code. Depending on how fast your CPU is this might take a while. Once it's done
 it will display something like this:
