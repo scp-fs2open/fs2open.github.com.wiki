@@ -16,7 +16,8 @@ Trivia: We use 3 as the leading number to denote that this is the 3rd incarnatio
 
  Version | Date       | Major Features 
 :--------|:-----------|:---------------
-| 3.8 | unreleased | FFmpeg for video & audio decoding, including support for H.264 encoded cutscenes
+| 3.8.2 | unreleased | Animations now use OpenGL texture arrays for improved performance |
+| 3.8 | [2017/08/22](http://www.hard-light.net/forums/index.php?topic=93812.0) | FFmpeg for video & audio decoding, including support for H.264 encoded cutscenes
 ||| Use OpenGL Core Profile for rendering
 ||| TrueType Fonts support for text rendering
 ||| Native particle generation system
