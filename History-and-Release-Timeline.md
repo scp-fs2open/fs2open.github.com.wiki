@@ -16,7 +16,8 @@ Trivia: We use 3 as the leading number to denote that this is the 3rd incarnatio
 
  Version | Date       | Major Features 
 :--------|:-----------|:---------------
-| 3.8.2 | unreleased | Multiple smaller OpenGL changes to improve rendering performance |
+| 3.8.2 | unreleased | Added full Unicode text support |
+||| Multiple smaller OpenGL changes to improve rendering performance |
 ||| Model rendering uses uniform buffer for less CPU overhead while rendering |
 ||| Animations now use OpenGL texture arrays for improved performance |
 | 3.8 | [2017/08/22](http://www.hard-light.net/forums/index.php?topic=93812.0) | FFmpeg for video & audio decoding, including support for H.264 encoded cutscenes
