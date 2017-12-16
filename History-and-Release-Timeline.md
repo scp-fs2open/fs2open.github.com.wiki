@@ -16,7 +16,8 @@ Trivia: We use 3 as the leading number to denote that this is the 3rd incarnatio
 
  Version | Date       | Major Features 
 :--------|:-----------|:---------------
-| 3.8.2 | unreleased | Added full Unicode text support |
+| 3.8.2 | unreleased | Added various translation features to allow better integration of translations into mods without distributing multiple versions for each language. |
+||| Added full Unicode text support |
 ||| Multiple smaller OpenGL changes to improve rendering performance |
 ||| Model rendering uses uniform buffer for less CPU overhead while rendering |
 ||| Animations now use OpenGL texture arrays for improved performance |
