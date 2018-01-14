@@ -18,6 +18,7 @@ Trivia: We use 3 as the leading number to denote that this is the 3rd incarnatio
 :--------|:-----------|:---------------
 | 3.8.2 | unreleased | Added support for displaying decals on the surface of an object |
 ||| Replaced Blinn-Phong BRDF with GGX BRDF |
+||| Add system for dynamically adding new SEXP operators. This can currently be used to call a Lua function like it would be a normal SEXP with full FRED support |
 ||| OpenAL Soft is now included by default in binary distributions of FSO |
 ||| Added various translation features to allow better integration of translations into mods without distributing multiple versions for each language. |
 ||| Added full Unicode text support |
