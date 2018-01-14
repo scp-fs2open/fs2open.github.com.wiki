@@ -16,7 +16,8 @@ Trivia: We use 3 as the leading number to denote that this is the 3rd incarnatio
 
  Version | Date       | Major Features 
 :--------|:-----------|:---------------
-| 3.8.2 | unreleased | Replaced Blinn-Phong BRDF with GGX BRDF |
+| 3.8.2 | unreleased | Added support for displaying decals on the surface of an object |
+||| Replaced Blinn-Phong BRDF with GGX BRDF |
 ||| OpenAL Soft is now included by default in binary distributions of FSO |
 ||| Added various translation features to allow better integration of translations into mods without distributing multiple versions for each language. |
 ||| Added full Unicode text support |
