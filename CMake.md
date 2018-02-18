@@ -12,10 +12,12 @@ If you want to add a new folder then you need to do three things:
 1. Add a `source_group` statement which specifies the folder path in IDEs. The syntax is pretty straight forward, just follow the already existing format.
 
 # Default files
-Default files are files that are embedded withing the executable so they don't need to exist in a mod. This is used for default table file or GLSL shaders. CMake changes how these files are handled and adds an automated process for including the files in the executable.
+Default files are files that are embedded withing the executable so they don't need to exist in a mod. This is used for default table file or GLSL shaders. The files will also be available through CFile so you can use the just like a normal file. CMake changes how these files are handled and adds an automated process for including the files in the executable.
 
 ## Add new default files
-All you need to do to add a new file is to place the file in `code/def_files` and add it to the `file_root_def_files_files` variable in `source_groups.cmake`. The CMake setup will automatically generate rules to include the content of that file in the executable.
+The default file layout follows the standard FSO mod data layout. If you want to add a new file to `data/effects` then you need to place your file in `code/def_files/data/effects`. To make CMake actually include the file you also need to edit `code/source_groups.cmake`. Search for `file_root_def_files_data`. After that are the files for the individual folders.
+
+If you don't want the file to be available through CFile you can add it to `files_root_def_files_builtin`.
 
 ## Change a default file
 Just change the contents of the file in `code/def_files`. The new file content will automatically be included in the executable the next time it is compiled.
