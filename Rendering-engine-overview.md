@@ -22,7 +22,11 @@ For optimizing the rendering of a large amount of objects the engine uses the `m
 The code for rendering a single gameplay frame is located in `game_render_frame()`. The FRED renderer works a bit differently and won't be discussed here. The names of the following sections are loosely based on the names of the tracing scoped in case you want to cross reference this page with the tracing output.
 
 A visual demonstration of how a single frame is rendered is available here:
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/RQS3Gj2GqTs/0.jpg)](https://www.youtube.com/watch?v=RQS3Gj2GqTs)
+[![Anatomy of an FSO frame](https://img.youtube.com/vi/RQS3Gj2GqTs/0.jpg)](https://www.youtube.com/watch?v=RQS3Gj2GqTs)
+
+Another demonstration which shows how the lighting works. NOTE: This version is based on an older version of the rendering engine where the directional part of the lighting was done in the main shader.
+
+[![Anatomy of an FSO frame 2](https://img.youtube.com/vi/A1aCiLUnX3Y/0.jpg)](https://www.youtube.com/watch?v=A1aCiLUnX3Y)
 
 ## Scene texture begin
 This binds and sets up the frame buffer object (FBO) into which the scene will be rendered into. It also clears the deferred buffers to their default values (see `gr_opengl_scene_texture_begin()` and `deferred-clear-f.sdr`).
