@@ -16,7 +16,12 @@ Trivia: We use 3 as the leading number to denote that this is the 3rd incarnatio
 
  Version | Date       | Major Features 
 :--------|:-----------|:---------------
-| 3.8.2 | unreleased | Added support for displaying decals on the surface of an object |
+| 3.8.2 | unreleased | Added new, markup based user interface system using libRocket. |
+||| Integrated support for the Discord Rich Presence API |
+||| Various translations improvements |
+||| Exposed the movie player to the scripting API for advanced display features |
+||| Refactored bitmap slot handling and removed the fixed upper limit on the number of bitmaps |
+||| Added support for displaying decals on the surface of an object |
 ||| Replaced Blinn-Phong BRDF with GGX BRDF |
 ||| Add system for dynamically adding new SEXP operators. This can currently be used to call a Lua function like it would be a normal SEXP with full FRED support |
 ||| OpenAL Soft is now included by default in binary distributions of FSO |
