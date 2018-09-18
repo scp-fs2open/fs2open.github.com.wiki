@@ -16,7 +16,8 @@ Trivia: We use 3 as the leading number to denote that this is the 3rd incarnatio
 
  Version | Date       | Major Features 
 :--------|:-----------|:---------------
-| 3.8.2 | unreleased | Added new, markup based user interface system using libRocket. |
+| 3.8.2 | unreleased | Converted pilot files from custom binary format the JSON |
+||| Added new, markup based user interface system using libRocket. |
 ||| Integrated support for the Discord Rich Presence API |
 ||| Various translations improvements |
 ||| Exposed the movie player to the scripting API for advanced display features |
