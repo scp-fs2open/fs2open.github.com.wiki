@@ -39,7 +39,7 @@ If everything works CMake will say `Generating done` at the end of the output wi
 ## Compiling with Visual Studio
 Start Visual Studio and use the `Open Project / Solution` action for loading the generated solution. Navigate to the build directory you specified in the CMake GUI and select the `FS2_Open` solution. After a short while the Visual Studio window should look like this:
 
-[[images/winCMake03.png]]
+[[https://i.imgur.com/NwE3Gtn.png]]
 
 What you need to do now depends on what you indent to do with the generated solutions.
 
