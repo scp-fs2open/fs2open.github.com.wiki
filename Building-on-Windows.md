@@ -1,13 +1,13 @@
-FSO uses CMake for setting up the Visual Studio solution files. Before you can build the engine you need to download it from here: <https://cmake.org/download/> At the time of writing, the newest version is 3.9 but any version after and including 3.4 is supported at the moment.
+FSO uses CMake for setting up the Visual Studio solution files. Before you can build the engine you need to download it from here: <https://cmake.org/download/> At the time of writing, the newest version is 3.16 RC3 but any version after and including 3.4 is supported at the moment.
 
 # Configuring the solution
 Once you have installed CMake you need to start the CMake GUI. The command line works as well but this guide will describe the procedure for the GUI.
 
 Fill in the location of the source directory in the first field. The second field specifies where the build files will be written to. Using the source directory as a build directory can lead to issues and FSO actively enforces a different build directory so you need to use another directory for that. Create a directory called `build` in the source code clone and point CMake to that directory. Click on `Configure` to start the procedure. A dialog box will pop up that want to know what generator to use. You must use the generator for your installed Visual Studio version here. CMake supports multiple platforms for each Visual Studio version. You can choose either 32-bit (no suffix) or 64-bit (has the `Win64` suffix). ARM is not supported by FSO.
 
-This is how the dialog should look now:
+This is how the dialog should look on CMake 3.16, if you're using Visual Studio 2017 on a 64-bit system:
 
-[[images/winCMake01.png]]
+[[https://i.imgur.com/MFXNYJj.png]]
 
 Click `Finish` and wait until CMake is finished. If you get an error that looks like this
 ```
@@ -26,6 +26,11 @@ Once finished, the CMake window should look like this:
 Before generating the solution you can adjust some CMake variables to customize the generated solutions:
 * `CMAKE_INSTALL_PREFIX`: This variable controls where the installed binaries will be copied when the solution is installed. Set this to your FreeSpace 2 root directory.
 * `FSO_FREESPACE_PATH`: If you plan on changing the engine code you should also set this variable to your FreeSpace root. It will allow you to run FSO directly from inside Visual Studio without copying the executables manually.
+
+**Make sure that `CMAKE_INSTALL_PREFIX` and `FSO_FREESPACE_PATH` use forward slashes (`/` rather than `\`), or the build will fail. Sometimes when using Windows' directory picker it will default to backward slashes**
+
+They're the variables highlighted in the screenshot below:
+[[https://i.imgur.com/hF6tRVc.png]]
 
 Once you are finished with customizing the variables you can hit the `Generate` button for finally generating the solution files.
 
