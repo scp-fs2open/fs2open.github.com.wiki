@@ -16,10 +16,10 @@ Trivia: We use 3 as the leading number to denote that this is the 3rd incarnatio
 
  Version | Date       | Major Features 
 :--------|:-----------|:---------------
-||||Added new features to ship lab|
-||||Improve ship handling in SEXP code for better performance|
-||||Improve Lua API with full type information|
-||||Used persistent buffer mapping for uniform buffers|
+|||Added new features to ship lab|
+|||Improve ship handling in SEXP code for better performance|
+|||Improve Lua API with full type information|
+|||Used persistent buffer mapping for uniform buffers|
 | 19.0.0 | [2020/01/25](https://www.hard-light.net/forums/index.php?topic=96226.0) | Converted pilot files from custom binary format the JSON |
 ||| Added new, markup based user interface system using libRocket. |
 ||| Integrated support for the Discord Rich Presence API |
