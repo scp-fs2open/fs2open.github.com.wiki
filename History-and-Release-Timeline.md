@@ -16,6 +16,8 @@ Trivia: We use 3 as the leading number to denote that this is the 3rd incarnatio
 
  Version | Date       | Major Features 
 :--------|:-----------|:---------------
+|||IPv6 support for multiplayer|
+|||Missile multi-lock|
 |||Added new features to ship lab|
 |||Improve ship handling in SEXP code for better performance|
 |||Improve Lua API with full type information|
