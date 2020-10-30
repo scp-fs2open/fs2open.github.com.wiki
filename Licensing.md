@@ -3,16 +3,21 @@ The FreeSpace Open source code is licensed under the following clause:
     All source code herein is the property of Volition, Inc. You may not sell or otherwise
     commercially exploit the source or things you created based on the source.
 
-This licence is not legally considered an Open Source licence, but is instead considered proprietary.
+This licence is not legally considered an Open Source licence, as it technically does not release any rights.  However, this has long been interpreted as allowing contributions (both additions and modifications) to the source code so long as nothing monetary was to be gained from them.  The full, current licence may be found in **Copying.md** in the root directory of the source code.
 
-# Licensing of Contributed Works
- All **_original_** source code of FreeSpace and its modifications are legal property of Volition. However, all **_new_** source code created by the SCP and contributors over the years are their respective property. 
+# Licensing of Contributions: A History
+All **_original_** source code of FreeSpace and its modifications are legal property of Volition.  However, all **_new_** source code created by the SCP and contributors over the years are their respective property. 
 
-This can cause confusion among those unfamiliar with the legalese, and most contributors end up releasing their contributions as unlicensed. It is ultimately the decision of the contributing coder to what their original works (not based on any of the existing source code by Volition) may be licensed under, so long as it respects the clauses of everyone else's licensing. **Contributors may not use a GPL licence on their original works in the FSO codebase**, since GPL requires _all_ of the sourcecode to be GPL'd.
+Most past contributors have released their contributions as not licensed, often under the assumption that their works would be absorbed into the ownership and rights as stated by the Volition license.  Legally speaking, "not licensed" means the authors still retain all rights to their contributions and have every legal authority granted to them.
 
-# Compatibility with Library Licences
-FSO's licence is generally pretty lenient for using libraries, so long as their license is compatible. Here are a number of common licences we've seen over the years:
+As time went on, the SCP realized that the situation of the legal gray area was potentially dangerous to the future of FreeSpace Open, and it was decided that we needed some level of protection that the Volition license could not promise.
 
+# Licensing of Contributions: Now
+All contributions to the FreeSpace Open Code base made on or after November 1st, 2020, fall under the terms of the [**Unlicense**](https://unlicense.org).  Additionally, authors of contributions made before this date who opt-in to the terms of the Unlicense are listed in the **Unlicense Contributors** section of this page.
+
+# Compatibility with Library Licenses
+This section addresses a number of licenses commonly used by third-party libraries, should a contributor decide to use one in FreeSpace Open.
+ 
 ## GPL
 The most restrictive of licences we've seen, our licence is not compatible with GPL since the original codebase is still property of Volition. This unfortunately means the libraries that are only available under GPL cannot be used in FSO in any form.
 
@@ -32,7 +37,9 @@ MageKing17
 Baezon (Asteroth)
 Goober5000
 z64555
+notimaginative (taylor)
+JohnAFernandez (Cyborg17, Cyborg)
 ```
 
 # DISCLAIMER
-This document was written by coders and only exists to establish a set of guidelines. It is not legally binding or anything like that.
+This document was written by programmers and are not authorities in law, in any shape or form.
