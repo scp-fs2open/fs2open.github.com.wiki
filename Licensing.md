@@ -6,7 +6,12 @@ The FreeSpace Open source code is licensed under the following clause:
 This licence is not legally considered an Open Source licence, as it technically does not release any rights.  However, this has long been interpreted as allowing contributions (both additions and modifications) to the source code so long as nothing monetary was to be gained from them.  The full, current licence may be found in **Copying.md** in the root directory of the source code.
 
 # Licensing of Contributions: A History
-All **_original_** source code of FreeSpace and its modifications are legal property of Volition.  However, all **_new_** source code created by the SCP and contributors over the years are their respective property. 
+
+    Modifications by members of the FreeSpace Source Code Project are
+    released under whatever terms the individual authors choose, but the
+    above notice continues to apply to all fs2_open code.
+
+All **_original_** source code of FreeSpace and its modifications are legal property of Volition.  However, all **_new_** source code created by the SCP and contributors over the years are their respective property.  This provision can be tracked down in the SVN history to the commit that created the original COPYING file in 2003.
 
 Most past contributors have released their contributions as not licensed, often under the assumption that their works would be absorbed into the ownership and rights as stated by the Volition license.  Legally speaking, "not licensed" means the authors still retain all rights to their contributions and have every legal authority granted to them.
 
