@@ -1,4 +1,4 @@
-The FreeSpace Open source code is licensed under the following clause:
+The FreeSpace Open source code is licensed under three clauses. The first of which is the original "Volition Licence":
 
     All source code herein is the property of Volition, Inc. You may not sell or otherwise
     commercially exploit the source or things you created based on the source.
@@ -6,6 +6,7 @@ The FreeSpace Open source code is licensed under the following clause:
 This licence is not legally considered an Open Source licence, as it technically does not release any rights.  However, this has long been interpreted as allowing contributions (both additions and modifications) to the source code so long as nothing monetary was to be gained from them.  The full, current licence may be found in **Copying.md** in the root directory of the source code.
 
 # Licensing of Contributions: A History
+The second clause is the "Contributions Clause" which was added shortly after the source code was cloned into the SVN ancestor repository:
 
     Modifications by members of the FreeSpace Source Code Project are
     released under whatever terms the individual authors choose, but the
@@ -18,6 +19,8 @@ Most past contributors have released their contributions as not licensed, often 
 As time went on, the SCP realized that the situation of the legal gray area was potentially dangerous to the future of FreeSpace Open, and it was decided that we needed some level of protection that the Volition license could not promise.
 
 # Licensing of Contributions: Now
+The third clause is the "Unlicense Clause."
+
 All contributions to the FreeSpace Open Code base made on or after November 1st, 2020, fall under the terms of the [**Unlicense**](https://unlicense.org).  Additionally, authors of contributions made before this date who opt-in to the terms of the Unlicense are listed in the **Unlicense Contributors** section of this page.
 
 # Compatibility with Library Licenses
