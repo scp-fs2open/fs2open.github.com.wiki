@@ -1,3 +1,4 @@
+# Licensing of the Original Source
 The FreeSpace Open source code is licensed under three clauses. The first of which is the original "Volition Licence":
 
     All source code herein is the property of Volition, Inc. You may not sell or otherwise
@@ -5,7 +6,7 @@ The FreeSpace Open source code is licensed under three clauses. The first of whi
 
 This licence is not legally considered an Open Source licence, as it technically does not release any rights.  However, this has long been interpreted as allowing contributions (both additions and modifications) to the source code so long as nothing monetary was to be gained from them.  The full, current licence may be found in **Copying.md** in the root directory of the source code.
 
-# Licensing of Contributions: A History
+# Licensing of Contributions: Then
 The second clause is the "Contributions Clause" which was added shortly after the source code was cloned into the SVN ancestor repository:
 
     Modifications by members of the FreeSpace Source Code Project are
