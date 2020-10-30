@@ -24,5 +24,13 @@ The drawback however is that the use of the library "must be prominently display
 ## BSD and MIT
 It should be possible to use libraries which are licensed under one of these two licences without restriction. BSD has a few restrictions, but nothing that will notably affect us.
 
+# Unlicense Contributors
+These contributors have opted in to having all of their past, present, and future modifications licensed under the terms of [**Unlicense**](https://unlicense.org)
+```
+DahBlount
+MageKing17
+Baezon
+```
+
 # DISCLAIMER
 This document was written by coders and only exists to establish a set of guidelines. It is not legally binding or anything like that.
