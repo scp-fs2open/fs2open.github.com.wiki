@@ -29,7 +29,7 @@ These contributors have opted in to having all of their past, present, and futur
 ```
 DahBlount
 MageKing17
-Baezon
+Baezon (Asteroth)
 Goober5000
 z64555
 ```
