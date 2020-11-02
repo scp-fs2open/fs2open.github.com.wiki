@@ -1,12 +1,9 @@
 Currently there is no universal coding style but if you change an existing file the existing style should be kept.
 
 # Usage of C++ features
-Currently only the C++ language features supported by Visual Studio 2010 are allowed because we still support Windows XP (that may change should MinGW support be added at some point) so for now the usage of C++11 features is limited. For a full list see the documentation provided by Microsoft but here is an incomplete list of what isn't supported:
-* `enum class`
-* range-based-for (foreach-loop)
-* variadic templates
-* `std::thread`
-* Non-static data member initializers
+We currently have a minimum target of VS 2015 so the used C++ features should be available in that version. At the moment we have no hard limits on what GCC or clang version needs to be supported though.
+
+This means that all of C++11 and a decent amount of C++14 can be used.
 
 ## Specific language features
 
