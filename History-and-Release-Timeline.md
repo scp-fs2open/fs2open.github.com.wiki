@@ -14,8 +14,9 @@ This is an incomplete timeline of FSO releases, listing the "stable" version nex
 
 Trivia: We use 3 as the leading number to denote that this is the 3rd incarnation of FreeSpace's engine. FS1 uses 1.0, FS2 uses 2.0, and FSO uses the 3.0 versions.
 
- Version | Date       | Major Features 
+ Version | Date       | Major Changes 
 :--------|:-----------|:---------------
+|||Dropped support for Windows XP|
 |||IPv6 support for multiplayer|
 |||Missile multi-lock|
 |||Added new features to ship lab|
