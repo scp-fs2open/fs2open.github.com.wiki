@@ -8,7 +8,7 @@ Contributions include new features, bug fixes, enhancements to existing features
 # Branching Strategy
 * The `master` branch is not worked on directly, instead all contributions are done via Pull Requests (PR).
 * Releases are tags on `master`, they do not get their own branch.
-* Contributions get their own branch and this branch gets a PR.  Once the PR is complete and the branch is merged, that branch may not reused.
+* Contributions get their own branch and this branch gets a PR.  Once the PR is complete and the branch is merged, that branch may not be reused.
 
 ## If Contributions depend on another branch that's still in the PR review stage:
 * If the contribution is logically similar to the dependent branch:
