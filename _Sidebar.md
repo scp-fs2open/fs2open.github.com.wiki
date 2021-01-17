@@ -1,4 +1,3 @@
-***
 ### Quick Links
 * [Guidelines - Contributions](https://github.com/scp-fs2open/fs2open.github.com/wiki/Code-Contributions)
 * [Guidelines - Style](https://github.com/scp-fs2open/fs2open.github.com/wiki/Coding-style)
@@ -8,6 +7,3 @@
 ### External Links
 * [FreeSpace Wiki](https://wiki.hard-light.net/index.php/Main_Page)
 * [Hard Light Productions Portal](https://www.hard-light.net/)
-
-***
-
