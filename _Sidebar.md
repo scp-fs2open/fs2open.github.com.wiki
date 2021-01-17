@@ -1,4 +1,5 @@
 ### Quick Links
+* [Compilation Instructions](https://github.com/scp-fs2open/fs2open.github.com/wiki/Building)
 * [Guidelines - Contributions](https://github.com/scp-fs2open/fs2open.github.com/wiki/Code-Contributions)
 * [Guidelines - Style](https://github.com/scp-fs2open/fs2open.github.com/wiki/Coding-style)
 * [Licensing](https://github.com/scp-fs2open/fs2open.github.com/wiki/Licensing)
