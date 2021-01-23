@@ -1,6 +1,17 @@
+# Overview
 To help streamline how a new release would be handled here is a small list with the necessary steps:
 
 1. Create a forum post saying that we plan on a new release soon which contains a call for modders and users to bring breaking bugs or critical missing features to our attention so those can be fixed or added before the release. Features would only be added for mods that are close to completion.
 2. Once those issues have been resolved (or none have been reported) we begin by creating a release branch based on master and add a RC-1 tag for that commit. Based on that commit the first release candidate build is compiled.
 3. If bugs are found those are fixed and a new RC tag is created and new builds are posted. GOTO 3.
 4. If no bugs are reported the current release candidate will be relabeled as the final release and that commit is tagged as the release version.
+
+# Details
+Since this an involved procedure require collaboration between play testers and developers to resolve bugs, it would be beneficial to set some sort of dates and scheduling so that folks can prepare their daily work lives should they need or want to.  With that in mind, here are some "firm" policies regarding the New Release Procedure:
+* The Release Cycle begins on the last Friday of a business quarter, with the next month dedicated to bug hunting.
+* Each week has one Release Candidate, published every Friday.  This is so that, in theory, folks can use their weekends to help playtest and look for bugs.
+* There shall not be more than one RC per week unless special circumstances require it. The reasoning here is that, since this is a volunteer group, there is no guarantee that testers and devs will be able to test the changes on such short notice.  The one-per-week limit also allows for contributors that don't have the typical weekend days off to participate without feeling left out or pressured.
+* The target date set on the github milestone is a "firm" due date.  We want to publish a stable release by then, but we should prefer a reasonably high quality of "stable."
+* The target date is set as the second to last Friday of the month, to allow a sort of extra trial period for the final Release Candidate.
+* All during the Release Cycle, new features will not be merged (unless they are critical to a mod's development) and instead only High Priority bugs, as determined by the Bug Triage project, shall be considered.
+* Should a new bug occur at any point during the Release Cycle, it must be thoroughly diagnosed and prioritized accordingly before a new Release may be published.  Crashes, Freezes, and Regressions due to changes between RC's will always be a High Priority item.
