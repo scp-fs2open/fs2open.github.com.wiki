@@ -32,6 +32,7 @@ Contributions include new features, bug fixes, enhancements to existing features
 * Don't force-push your local branch to the remote branch while it is in PR review, unless necessary.
     * Example: An old PR passed the CI tests, but was not reviewed or merged in before another PR which may conflict with it.  A rebase on master plus a force-push is allowed here in order to check for conflicts and restart the CI tests.
 * Every commit must be buildable and can run using retail data. (Golden Rule)
+* Be wary of "cleaning" the codebase of invisible behavior in retail data, some mods may depend on it.  It's generally safer (albeit uglier) to only ever add new functionality.
 
 # Acknowledgements and Special Thanks
 [SelfGamer](https://github.com/SelfGamer) for branching strategy tips.
