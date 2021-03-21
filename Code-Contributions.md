@@ -8,7 +8,10 @@ Contributions include new features, bug fixes, enhancements to existing features
 # Branching Strategy
 * The `master` branch is not worked on directly, instead all contributions are done via Pull Requests (PR).
 * Releases are tags on `master`, they do not get their own branch.
-* Contributions get their own branch and this branch gets a PR.  Once the PR is complete and the branch is merged, that branch may not be reused.
+* Contributions get their own branch and this branch is used to create a PR.  Once the PR is successfully reviewed and the branch is merged, that branch may not be reused.
+  * These branches are known as "feature branches" or "topic branches," and is widely practiced by git users.
+  * The `master` branch on forks is never worked on by contributors.  Instead, it is used as a local clone of the `master` branch in the main repository and all feature branches made by the contributor will be based on/created from the `master` branch of their fork.
+  * The `master` branch of the fork must be kept up to date with the `master` branch of the main repository so as to minimize potential conflicts in the contributions.  To do this, pull `master` from the main repository (often referenced as "upstream") and then push `master` to your fork (often referenced as "origin").
 
 ## If Contributions depend on another branch that's still in the PR review stage:
 * If the contribution is logically similar to the dependent branch:
