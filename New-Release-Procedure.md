@@ -15,3 +15,9 @@ Since this an involved procedure require collaboration between play testers and 
 * The target date is set as the second to last Friday of the month, to allow a sort of extra trial period for the final Release Candidate.
 * All during the Release Cycle, new features will not be merged (unless they are critical to a mod's development) and instead only **High Priority** bugs, as determined by the [Bug Triage Project](https://github.com/scp-fs2open/fs2open.github.com/wiki/Code-Contributions), shall be considered.
 * Should a new bug occur at any point during the Release Cycle, it must be thoroughly diagnosed and prioritized accordingly before a new Release may be published.  Crashes, Freezes, and Regressions due to changes between RC's will always be a High Priority item.
+
+# How to trigger a release
+The release process is fully automated and run via GitHub Actions. The relevant workflow is available here: https://github.com/scp-fs2open/nightlybuild/actions/workflows/release_build.yml
+
+Choose the "Run workflow" dropdown, fill the "Release version" field and click "Run workflow". The value for the release field must be "&lt;major&gt;.&lt;minor&gt;.&lt;build&gt;" with an optional suffix for a prerelease (e.g. "-RC1").
+For releasing 21.0 RC2, the field would need the value 21.0.0-RC2. Please note that the version needs a template in the [templates folder](https://github.com/scp-fs2open/nightlybuild/tree/master/templates).
