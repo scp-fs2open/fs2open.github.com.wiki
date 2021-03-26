@@ -22,6 +22,7 @@ This was changes in 2019 since version numbers didn't mean anything specific and
 
  Version | Date       | Major Changes 
 :--------|:-----------|:---------------
+|||LZ4 Compression added for game files|
 |||Turrets on moving subobjects enabled|
 |||Changed nebula fog distance from a linear to exponential model|
 |||Fixed bomb intercept in multiplayer|
