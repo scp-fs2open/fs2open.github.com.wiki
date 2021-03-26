@@ -16,9 +16,14 @@ Trivia: We use 3 as the leading number to denote that this is the 3rd incarnatio
 
  Version | Date       | Major Changes 
 :--------|:-----------|:---------------
+|||Turrets on moving subobjects enabled|
+|||Changed nebula fog distance from a linear to exponential model|
+|||Fixed bomb intercept in multiplayer|
+|||Removed fireball limit|
 |||Added a dynamic action system for more modder control of effects|
 |21.0.0|[2021/01/27](https://www.hard-light.net/forums/index.php?topic=97293.msg1907332#msg1907332)|Dropped support for Windows XP|
 |||IPv6 support for multiplayer|
+|||Fixed Primary fire and dumb fire missile firing in multiplayer|
 |||Missile multi-lock|
 |||Added new features to ship lab|
 |||Improve ship handling in SEXP code for better performance|
