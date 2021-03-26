@@ -10,9 +10,15 @@ The individual programmers who were making enhancements to the original code soo
 ## Release Timeline ##
 This is an incomplete timeline of FSO releases, listing the "stable" version next to their notable features.
 
- 3.Major_revision.Minor_revision
+Version numbers have this general format:
 
-Trivia: We use 3 as the leading number to denote that this is the 3rd incarnation of FreeSpace's engine. FS1 uses 1.0, FS2 uses 2.0, and FSO uses the 3.0 versions.
+```
+<year>.<minor>.0
+```
+The minor starts with 0 for the first release of the year. After that, odd minor numbers indicate nightly builds, and even numbers are release builds.
+
+Trivia: We previously used 3 as the leading number to denote that this is the 3rd incarnation of FreeSpace's engine. FS1 uses 1.0, FS2 uses 2.0, and FSO uses the 3.0 versions.
+This was changes in 2019 since version numbers didn't mean anything specific and year based versions make more sense for us in general.
 
  Version | Date       | Major Changes 
 :--------|:-----------|:---------------
