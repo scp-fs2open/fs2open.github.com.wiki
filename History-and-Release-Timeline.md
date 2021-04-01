@@ -22,6 +22,7 @@ This was changed in 2019 since version numbers didn't mean anything specific and
 
  Version | Date       | Major Changes 
 :--------|:-----------|:---------------
+|||Support for Multiplayer command briefing and cutscenes
 |||LZ4 Compression added for game files|
 |||Turrets on moving subobjects enabled|
 |||Changed nebula fog distance from a linear to exponential model|
