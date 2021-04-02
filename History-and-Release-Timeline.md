@@ -22,7 +22,6 @@ This was changed in 2019 since version numbers didn't mean anything specific and
 
  Version | Date       | Major Changes 
 :--------|:-----------|:---------------
-|||Multiplayer command briefing and cutscenes
 |||LZ4 Compression added for game files|
 |||Turrets on moving subobjects enabled|
 |||Changed nebula fog distance from a linear to exponential model|
@@ -31,6 +30,7 @@ This was changed in 2019 since version numbers didn't mean anything specific and
 |||Added a dynamic action system for more modder control of effects|
 |21.0.0|[2021/01/27](https://www.hard-light.net/forums/index.php?topic=97293.msg1907332#msg1907332)|Dropped support for Windows XP|
 |||IPv6 support for multiplayer|
+|||Multiplayer command briefing and cutscenes|
 |||Fixed Primary fire and dumb fire missile firing in multiplayer|
 |||Missile multi-lock|
 |||Added new features to ship lab|
