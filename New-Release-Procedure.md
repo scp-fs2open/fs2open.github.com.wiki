@@ -9,6 +9,8 @@ To help streamline how a new release would be handled here is a small list with 
 # Details
 Since this an involved procedure require collaboration between play testers and developers to resolve bugs, it would be beneficial to set some sort of dates and scheduling so that folks can prepare their daily work lives should they need or want to.  With that in mind, here are some "firm" policies regarding the New Release Procedure:
 * The Release Cycle begins on the last Friday of a business quarter, with the next month dedicated to bug hunting.
+  * Should there be any features that are not ready for merging, they are turned into a PR draft and labeled with "Waiting for Stable"
+  * There is a hard time limit of 1 week to decide if a feature should be merged or not after the start of the cycle. After this time limit, it is pushed back after the release
 * Each week has one Release Candidate, published every Friday.  This is so that, in theory, folks can use their weekends to help playtest and look for bugs.
   * There shall not be more than one RC per week unless special circumstances require it. The reasoning here is that, since this is a volunteer group, there is no guarantee that testers and developers will be able to test the changes on such short notice.  The one-per-week limit also allows for contributors that don't have the typical weekend days off to participate without feeling left out or pressured.
 * The target date set on the Github milestone is a "firm" due date.  We want to publish a stable release by then, but we should prefer a reasonably high quality of "stable."
