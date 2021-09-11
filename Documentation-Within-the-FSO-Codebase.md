@@ -6,7 +6,7 @@ We use [doxygen](https://www.doxygen.nl/index.html) formatting to document the c
 * **@param** -- Documents each of the input parameters to the function. **@param[in]** for input params, **@param[out]** for output params, and **@param[in/out]** for bi-directional
 * **@note** -- Use if there's something you want to bring attention to, clarify, or re-iterate from the @brief or @details
 * **@warning** -- Use if there's something that could cause trouble if a coder is not cautious, such as the possibility of an overflowing array
-* **@return** -- Use to document all possible return values.  Get the point across, you don't have to be specific like "@return 1 if the answer is 1, @return 2 if the answer is 2"
+* **@return** -- Use to document all possible return values.  Get the point across, you don't have to be specific like "_@return 1 if the answer is 1, @return 2 if the answer is 2_"
 
 Doxygen supports two major styles of documenting, we largely used the C++ style one which uses /**
 
