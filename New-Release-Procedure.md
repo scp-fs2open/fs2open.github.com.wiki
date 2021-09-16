@@ -13,9 +13,10 @@ Since this an involved procedure require collaboration between play testers and 
   * There is a hard time limit of 1 week to decide if a feature should be merged or not after the start of the cycle. After this time limit, it is pushed back after the release
 * Each week has one Release Candidate, published every Friday.  This is so that, in theory, folks can use their weekends to help playtest and look for bugs.
   * There shall not be more than one RC per week unless special circumstances require it. The reasoning here is that, since this is a volunteer group, there is no guarantee that testers and developers will be able to test the changes on such short notice.  The one-per-week limit also allows for contributors that don't have the typical weekend days off to participate without feeling left out or pressured.
-* The target date set on the Github milestone is a "firm" due date.  We want to publish a stable release by then, but we should prefer a reasonably high quality of "stable."
-* The target date is set as the second to last Friday of the month, to allow a sort of extra trial period for the final Release Candidate.
+* The target date set on the Github milestone is when the cycle *begins*.  Due dates don't work well with our volunteer organization because we can't guarantee qualified people will be available to go through with the RC.
+* The target date is set as the second to last Friday of the month.
 * All during the Release Cycle, new features will not be merged (unless they are critical to a mod's development) and instead only **High Priority** bugs, as determined by the [Bug Triage Project](https://github.com/scp-fs2open/fs2open.github.com/wiki/Code-Contributions), shall be considered.
+  * Only **High Priority** bugs and their fixes determine if another Release Candidate is required.  If there are no **High Priority** items that pop up (and subsequently resolved) after a Release Candidate becomes available, and at least one week but at most two weeks have passed, then that Candidate becomes Final.
 * Should a new bug occur at any point during the Release Cycle, it must be thoroughly diagnosed and prioritized accordingly before a new Release may be published.  Crashes, Freezes, and Regressions due to changes between RC's will always be a High Priority item.
 
 # How to trigger a release
