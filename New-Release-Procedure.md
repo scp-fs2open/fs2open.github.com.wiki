@@ -18,6 +18,7 @@ Since this an involved procedure require collaboration between play testers and 
 * All during the Release Cycle, new features will not be merged (unless they are critical to a mod's development) and instead only **High Priority** bugs, as determined by the [Bug Triage Project](https://github.com/scp-fs2open/fs2open.github.com/wiki/Code-Contributions), shall be considered.
   * Only **High Priority** bugs and their fixes determine if another Release Candidate is required.  If there are no **High Priority** items that pop up (and subsequently resolved) after a Release Candidate becomes available, and at least one week but at most two weeks have passed, then that Candidate becomes Final.
 * Should a new bug occur at any point during the Release Cycle, it must be thoroughly diagnosed and prioritized accordingly before a new Release may be published.  Crashes, Freezes, and Regressions due to changes between RC's will always be a High Priority item.
+* **All bugfix PR's during a release cycle must have an attached issue**  This is so that potentially high-priority items don't slip through the Bug Triage project, since it is the primary means of determining if a Release Candidate is eligible for publishing as Final.
 
 # How to trigger a release
 The release process is fully automated and run via GitHub Actions. The relevant workflow is available here: https://github.com/scp-fs2open/nightlybuild/actions/workflows/release_build.yml
