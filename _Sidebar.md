@@ -1,5 +1,6 @@
 ### Quick Links
 * [Compilation Instructions](https://github.com/scp-fs2open/fs2open.github.com/wiki/Building)
+* [Debugging Instructions](https://github.com/scp-fs2open/fs2open.github.com/wiki/Debugging)
 * [Guidelines - Contributions](https://github.com/scp-fs2open/fs2open.github.com/wiki/Code-Contributions)
 * [Guidelines - Documentation](https://github.com/scp-fs2open/fs2open.github.com/wiki/Documentation-Within-the-FSO-Codebase)
 * [Guidelines - Release Cycles](https://github.com/scp-fs2open/fs2open.github.com/wiki/New-Release-Procedure)
