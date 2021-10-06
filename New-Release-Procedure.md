@@ -20,8 +20,18 @@ Since this an involved procedure require collaboration between play testers and 
 * Should a new bug occur at any point during the Release Cycle, it must be thoroughly diagnosed and prioritized accordingly before a new Release may be published.  Crashes, Freezes, and Regressions due to changes between RC's will always be a High Priority item.
 * **_!!All bugfix PR's during a release cycle must have an attached issue!!_**  This is so that potentially high-priority items don't slip through the Bug Triage project, since it is the primary means of determining if a Release Candidate is eligible for publishing as Final.
 
-# How to trigger a release
+# How to trigger a release cycle
 The release process is fully automated and run via GitHub Actions. The relevant workflow is available here: https://github.com/scp-fs2open/nightlybuild/actions/workflows/release_build.yml
 
 Choose the "Run workflow" dropdown, fill the "Release version" field and click "Run workflow". The value for the release field must be "&lt;major&gt;.&lt;minor&gt;.&lt;build&gt;" with an optional suffix for a prerelease (e.g. "-RC1").
 For releasing 21.0 RC2, the field would need the value 21.0.0-RC2. Please note that the version needs a template in the [templates folder](https://github.com/scp-fs2open/nightlybuild/tree/master/templates).
+
+
+# Point Release Cycles
+Starting in October 2021, we're trying out release cycles for so-called "point releases."  These are releases that are done between the normal scheduled releases and are bugfix only.  There are two styles of point release cycles, first of which is called "hotfix style" and the second of which is called "half cycle style."
+
+The hotfix style is triggered whenever a high-priority bug is found after publishing a standard release, and is one that can not wait to be addressed by the next standard release.  The selection of said bugs is at the discretion of the SCP.  These bugs are marked as high priority, milestoned to a point release version (such as 21.4.1), and the point release cycle has a motus operende similar to standard cycles (release candidate on the weekend, up to two weeks of testing).
+
+The half cycle style is triggered half-way between standard release cycles (2 months), and has a motus operende similar to standard cycles (release candidate on the weekend, up to two weeks of testing).
+
+Both point release cycle styles will include only bug fixes, cleanups, refactors, and qualifying QoL features (as determined by the SCP).
