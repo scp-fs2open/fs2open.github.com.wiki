@@ -28,7 +28,7 @@ For releasing 21.0 RC2, the field would need the value 21.0.0-RC2. Please note t
 
 
 # Point Release Cycles
-Starting in October 2021, we're trying out release cycles for so-called "point releases."  These are releases that are done between the normal scheduled releases and are bugfix only.  There are two styles of point release cycles, first of which is called "hotfix style" and the second of which is called "half cycle style."
+Starting in October 2021, we're trying out release cycles for so-called "point releases."  These are releases that are done between the normal scheduled releases and include only bugfixes and a few QoL adjustments.  There are two styles of point release cycles, first of which is called "hotfix style" and the second of which is called "half cycle style."
 
 The hotfix style is triggered whenever a high-priority bug is found after publishing a standard release, and is one that can not wait to be addressed by the next standard release.  The selection of said bugs is at the discretion of the SCP.  These bugs are marked as high priority, milestoned to a point release version (such as 21.4.1), and the point release cycle has a motus operende similar to standard cycles (release candidate on the weekend, up to two weeks of testing).
 
