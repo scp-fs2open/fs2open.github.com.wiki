@@ -24,7 +24,10 @@ Since this an involved procedure require collaboration between play testers and 
 The release process is fully automated and run via GitHub Actions. The relevant workflow is available here: https://github.com/scp-fs2open/nightlybuild/actions/workflows/release_build.yml
 
 Choose the "Run workflow" dropdown, fill the "Release version" field and click "Run workflow". The value for the release field must be "&lt;major&gt;.&lt;minor&gt;.&lt;build&gt;" with an optional suffix for a prerelease (e.g. "-RC1").
-For releasing 21.0 RC2, the field would need the value 21.0.0-RC2. Please note that the version needs a template in the [templates folder](https://github.com/scp-fs2open/nightlybuild/tree/master/templates).
+
+For releasing 21.0 RC2, the field would need the value 21.0.0-RC2.
+
+Please note that the version needs a template in the [templates folder](https://github.com/scp-fs2open/nightlybuild/tree/master/templates).  This template is used to make the forum post within the [Hard-Light forums](https://www.hard-light.net/forums/index.php?board=50.0), and should include all merged PR's since the previous release, as well as link to the forum post of the previous release.
 
 
 # Point Release Cycles
