@@ -37,4 +37,4 @@ The hotfix style is triggered whenever a high-priority bug is found after publis
 
 The half cycle style is triggered half-way between standard release cycles (2 months), and has a motus operende similar to standard cycles (release candidate on the weekend, up to two weeks of testing).
 
-Both point release cycle styles will include only bug fixes, cleanups, refactors, and qualifying QoL features (as determined by the SCP).
+Both point release cycle styles will include only bug fixes, cleanups, refactors, and qualifying QoL features (as determined by the SCP).  During the point release cycle, all qualifying changes may be included in the release, even ones that only address low-priority issues.
