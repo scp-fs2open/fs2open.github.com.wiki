@@ -21,13 +21,10 @@ Since this an involved procedure require collaboration between play testers and 
 * **_!!All bugfix PR's during a release cycle must have an attached issue!!_**  This is so that potentially high-priority items don't slip through the Bug Triage project, since it is the primary means of determining if a Release Candidate is eligible for publishing as Final.
 
 # How to trigger a release cycle
-The release process is fully automated and run via GitHub Actions. The relevant workflow is available here: https://github.com/scp-fs2open/nightlybuild/actions/workflows/release_build.yml
 
-Choose the "Run workflow" dropdown, fill the "Release version" field and click "Run workflow". The value for the release field must be "&lt;major&gt;.&lt;minor&gt;.&lt;build&gt;" with an optional suffix for a prerelease (e.g. "-RC1").
+Make sure `cmake/version.cmake` contains the right version number. Edit `ci/post/release.mako`, remove the past changelog if there is any, add the changelog for the new release and commit your changes.
 
-For releasing 21.0 RC2, the field would need the value 21.0.0-RC2.
-
-Please note that the version needs a template in the [templates folder](https://github.com/scp-fs2open/nightlybuild/tree/master/templates).  This template is used to make the forum post within the [Hard-Light forums](https://www.hard-light.net/forums/index.php?board=50.0), and should include all merged PR's since the previous release, as well as link to the forum post of the previous release.
+Once you're done, tag the last commit as `release_<major>_<minor>_<build>` and push that commit as well as the tag. That push will trigger the release process. To watch the progress, open [the Actions tab on GitHub](https://github.com/scp-fs2open/fs2open.github.com/actions) and look for a new entry labelled `Build Release package`. That run will list all of the individual jobs that are part of the release process and will allow you to re-run failed job in case of some intermittant failure (i.e. during the Qt5 installation). Once everything is done, the build should show up on the GitHub Releases tab, a forum post should be on HLP and the build show up on Nebula.
 
 
 # Point Release Cycles
