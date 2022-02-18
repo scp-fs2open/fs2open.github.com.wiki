@@ -24,7 +24,9 @@ Since this an involved procedure require collaboration between play testers and 
 
 Make sure `cmake/version.cmake` contains the right version number. Edit `ci/post/release.mako`, remove the past changelog if there is any, add the changelog for the new release and commit your changes.
 
-Once you're done, tag the last commit as `release_<major>_<minor>_<build>` and push that commit as well as the tag. That push will trigger the release process. To watch the progress, open [the Actions tab on GitHub](https://github.com/scp-fs2open/fs2open.github.com/actions) and look for a new entry labelled `Build Release package`. That run will list all of the individual jobs that are part of the release process and will allow you to re-run failed job in case of some intermittant failure (i.e. during the Qt5 installation). Once everything is done, the build should show up on the GitHub Releases tab, a forum post should be on HLP and the build show up on Nebula.
+Once you're done, tag the last commit as `release_<major>_<minor>_<build>`, push that commit, and then push the tag.  Release candidates have the same process except the tags are of the form `release_<major>_<minor>_<build>_RC<iteration>`.
+
+Once the tag is pushed will trigger the release action.  To watch the progress, open [the Actions tab on GitHub](https://github.com/scp-fs2open/fs2open.github.com/actions) and look for a new entry labelled `Build Release package`. That run will list all of the individual jobs that are part of the release process and will allow you to re-run failed job in case of some intermittent failure (i.e. during the Qt5 installation). Once everything is done, the build should show up on the GitHub Releases tab, a forum post should be on HLP and the build show up on Nebula.
 
 
 # Point Release Cycles
