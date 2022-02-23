@@ -28,6 +28,45 @@ Once you're done, tag the last commit as `release_<major>_<minor>_<build>`, push
 
 Once the tag is pushed will trigger the release action.  To watch the progress, open [the Actions tab on GitHub](https://github.com/scp-fs2open/fs2open.github.com/actions) and look for a new entry labelled `Build Release package`. That run will list all of the individual jobs that are part of the release process and will allow you to re-run failed job in case of some intermittent failure (i.e. during the Qt5 installation). Once everything is done, the build should show up on the GitHub Releases tab, a forum post should be on HLP and the build show up on Nebula.
 
+## Publishing Failures
+In the case that the builds were successfully compiled and packaged, but failed to upload to the [Release FTP](https://github.com/scp-fs2open/fs2open.github.com/releases), badged members need not re-run the build-release workflow.  The manual override process is as follows.
+
+1. Go to the [build-release workflow history](https://github.com/scp-fs2open/fs2open.github.com/actions/workflows/build-release.yaml)
+
+2. Click on the most recent run of the workflow. Example: 
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/5084344/155370849-c43eb5a2-ac25-4908-9d42-1e42342bd177.png">
+</p>
+
+3. On the left hand side of the page that opens, note which Build Distribution job failed.  In this example, the Windows x64 SSE2 job failed:
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/5084344/155371144-ac4e6d8e-a5f9-4d26-a141-7c527649b820.png">
+</p>
+
+4. Scroll down on the right hand side, find and download the release .zip (-builds-Win32 or -builds-x64) and debug .7z packages within the Artifacts group.
+
+5. If the packages were downloaded as .zip.zip or .7z.zip, you'll have to unzip them into their proper .zip and .7z forms.
+
+6. Go to the [Release FTP](https://github.com/scp-fs2open/fs2open.github.com/releases)
+
+7. Click the Pencil icon to the right of the release.  
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/5084344/155372075-2959b348-ab44-442f-b8b1-51e90870b5ee.png">
+</p>
+
+8. Scroll down to the file list, and look for any files that have a red ! icon to the side of them.  These are the files that have to be deleted with the black X and then uploaded with the packages you had just gotten earlier
+
+9. Upload the missing packages by drag-and-drop into the box here, or click on the box to get the file upload dialog.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/5084344/155372550-a7456036-59c9-4c89-9cf1-2f199da09c19.png">
+</p>
+
+10. Once the packages have been uploaded, click on ![Update Release](https://user-images.githubusercontent.com/5084344/155374869-c7073f22-cee2-4330-b15d-5eddce9239be.png)
+
 
 # Point Release Cycles
 Starting in October 2021, we're trying out release cycles for so-called "point releases."  These are releases that are done between the normal scheduled releases and include only bugfixes and a few QoL adjustments.  There are two styles of point release cycles, first of which is called "hotfix style" and the second of which is called "half cycle style."
