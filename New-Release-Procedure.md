@@ -59,7 +59,7 @@ In the case that the builds were successfully compiled and packaged, but failed 
 <img src="https://user-images.githubusercontent.com/5084344/155372075-2959b348-ab44-442f-b8b1-51e90870b5ee.png">
 </p>
 
-8. Scroll down to the file list, and look for any files that have a red ! icon to the side of them.  These are the files that have to be deleted with the black X and then uploaded with the packages you had just gotten earlier
+8. Scroll down to the file list, and look for any files that have a <img src="https://user-images.githubusercontent.com/5084344/156694389-7b8d0758-3244-4f95-a30f-09b6094debdd.png"> icon to the side of them.  These are the files that have to be deleted with the black X and then uploaded with the packages you had just gotten earlier
 
 9. Upload the missing packages by drag-and-drop into the box here, or click on the box to get the file upload dialog.
 
