@@ -28,7 +28,7 @@ Next, create an **annotated** tag and label it as `release_<major>_<minor>_<buil
 
 `git tag -a -m "Manual build commit" <tag_name>` # will create an annotated tag on the current HEAD
 
-`git tag -a -f "Manual build commit" <tag_name> <tag_name>` # will force the lightweight tag to be an annotated tag of the same name.
+`git tag -a -f <tag_name> <tag_name>` # will force the lightweight tag to be an annotated tag of the same name.  You may need to provide a new commit message.
 
 `git push --force upstream <tag_name>` # Lightweight tags that were accidentally pushed to upstream must be force pushed with their correct annotated tag.  Beware that this will trigger a build again.
 
