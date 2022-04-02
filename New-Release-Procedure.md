@@ -20,21 +20,32 @@ Since this an involved procedure require collaboration between play testers and 
 * Should a new bug occur at any point during the Release Cycle, it must be thoroughly diagnosed and prioritized accordingly before a new Release may be published.  Crashes, Freezes, and Regressions due to changes between RC's will always be a High Priority item.
 * **_!!All bugfix PR's during a release cycle must have an attached issue!!_**  This is so that potentially high-priority items don't slip through the Bug Triage project, since it is the primary means of determining if a Release Candidate is eligible for publishing as Final.
 
-# How to trigger a release cycle
+# How to trigger a release cycle using Github Actions
+- [ ] Update changelog.md to include major changes (new features, significant behavior changes, etc.)
+- [ ] Update `ci/post/release.mako` to reference the previous release (not release candidate) thread in the forums
+- [ ] Commit with `git add .`
+- [ ] Push your changes to your fork, and create a PR for approval
+- [ ] Use the `Trigger a Release` workflow in the [nightlybuild repository](https://github.com/scp-fs2open/nightlybuild/actions) and fill out the proper fields
+- [ ] Ensure all builds have been built and packaged within the `Build Release Package` workflow] in the [fs2open.github.com repository](https://github.com/scp-fs2open/fs2open.github.com/actions)
+- [ ] Ensure success of the `Post Release Builds` workflow in the [fs2open.github.com repository](https://github.com/scp-fs2open/fs2open.github.com/actions)
 
-Make sure `cmake/version.cmake` contains the right version number. Edit `ci/post/release.mako`, remove the past changelog if there is any, add the changelog for the new release and commit your changes.
-
-Next, create an **annotated** tag and label it as `release_<major>_<minor>_<build>`. Commit the tag, then push to the repo.  Release candidates have the same process except the tags are of the form `release_<major>_<minor>_<build>_RC<iteration>`.
-
-`git tag -a -m "Manual build commit" <tag_name>` # will create an annotated tag on the current HEAD
-
-`git tag -a -f <tag_name> <tag_name>` # will force the lightweight tag to be an annotated tag of the same name.  You may need to provide a new commit message.
-
-`git push --force upstream <tag_name>` # Lightweight tags that were accidentally pushed to upstream must be force pushed with their correct annotated tag.  Beware that this will trigger a build again.
+# How to trigger a release cycle using Git
+- [ ] Update changelog.md to include major changes (new features, significant behavior changes, etc.)
+- [ ] Update `ci/post/release.mako` to reference the previous release (not release candidate) thread in the forums
+- [ ] Create `version_override.cmake` to update the revision string used internally and on the forums.
+- [ ] Commit with `git add .` and `git commit -m "Manual build commit"`
+- [ ] Create an **annotated** tag: `git tag -a release_<major>_<minor>_<build> -m "Build commit tag"`
+  * `<major>` is the last two digits of the year
+  * `<minor>` is the quarter (even numbered)
+  * `<build>` is the "point release" (usually 0)
+  * Release candidates use the form of `release_<major>_<minor>_<build>_RC<iteration>` ex: `release_22_0_0_RC5`
+- [ ] Push with `git push upstream --tags`
+  * This will create a tagged commit that is floating off of the `master` branch and trigger the `Build Release package` workflow
+- [ ] Ensure all builds have been built and packaged within the `Build Release Package` workflow] in the [fs2open.github.com repository](https://github.com/scp-fs2open/fs2open.github.com/actions)
+- [ ] Ensure success of the `Post Release Builds` workflow in the [fs2open.github.com repository](https://github.com/scp-fs2open/fs2open.github.com/actions)
 
 **!!WARNING!!** The tag must not be a lightweight tag.  Although the build process will still trigger, our publishing script will fail.  GUI git integrations such as TortoiseGIT may prefer to use lightweight tags over annotated, so check the tag first before pushing.
 
-Once the tag is pushed will trigger the release action.  To watch the progress, open [the Actions tab on GitHub](https://github.com/scp-fs2open/fs2open.github.com/actions) and look for a new entry labelled `Build Release package`. That run will list all of the individual jobs that are part of the release process and will allow you to re-run failed job in case of some intermittent failure (i.e. during the Qt5 installation). Once everything is done, the build should show up on the GitHub Releases tab, a forum post should be on HLP and the build show up on Nebula.
 
 ## Publishing Failures
 In the case that the builds were successfully compiled and packaged, but failed to upload to the [Release FTP](https://github.com/scp-fs2open/fs2open.github.com/releases), badged members need not re-run the build-release workflow.  The manual override process is as follows.
@@ -74,6 +85,8 @@ In the case that the builds were successfully compiled and packaged, but failed 
 </p>
 
 10. Once the packages have been uploaded, click on ![Update Release](https://user-images.githubusercontent.com/5084344/155374869-c7073f22-cee2-4330-b15d-5eddce9239be.png)
+
+11. Manually trigger the `Post Release Builds` workflow, using the tag name of release as it shows up in git. ex: `release_22_0_0`
 
 
 # Point Release Cycles
