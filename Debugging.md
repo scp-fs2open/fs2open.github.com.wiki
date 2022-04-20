@@ -1,5 +1,8 @@
 This page serves as the redirect for specific debugging procedures for supported operating systems.
 
+## CMAKE
+[[Set up debugging with CMAKE]]
+
 ## Linux
 TODO
 
