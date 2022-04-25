@@ -29,7 +29,7 @@ The process is similar to the setup for debugging Freespace, except that you'll 
 # Setting up debugging with Mod Assets
 Simply add the `-mod` command to the **Command Arguments** property and supply the directories to all mod folders you wish to work with as a comma delimited list. For example: `-mod mod1root/mod1,mod2root/mod2,.`  You will have to change this listing every time you wish to work with a different set of mods.
 
-If using Knossos, the mod folders may have a root folder with the actual mod dir as a subdir along with a `mod.json` and `user.json`.  When debugging from the IDE, you want to give `-mod` the folder that has `data` as its immediate subdirectory and/or a bunch of `.vp` files.
+If using Knossos, the mod folders may have a root folder with the actual mod dir as a subdir along with a `mod.json` and `user.json`.  When debugging from the IDE, you want to give `-mod` the folder that has `data/` as its immediate subdirectory and/or a bunch of `.vp` files.
 
 You can use the usual directory navigation schemes, such as `./` and `../` to specify higher level directories.
 
