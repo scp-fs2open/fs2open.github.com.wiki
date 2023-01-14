@@ -88,6 +88,8 @@ In the case that the builds were successfully compiled and packaged, but failed 
 
 11. Manually trigger the `Post Release Builds` workflow, using the tag name of release as it shows up in git. ex: `release_22_0_0`
 
+# Post Publishing
+Once the release is properly published and the forum post and change log are finished, please link the forum post in the github release description, with a description of "Forum release page and change log".  This is for issue #4131.
 
 # Point Release Cycles
 Starting in October 2021, we're trying out release cycles for so-called "point releases."  These are releases that are done between the normal scheduled releases and include only bugfixes and a few QoL adjustments.  There are two styles of point release cycles, first of which is called "hotfix style" and the second of which is called "half cycle style."
