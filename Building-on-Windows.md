@@ -87,8 +87,13 @@ It is recommended that you create configurations for at least debug and release 
 
 In the settings dialog, click the "+" button to create a new configuration. 
 ![image](https://user-images.githubusercontent.com/280879/219101879-3c1c2a3f-b61c-40a5-a654-a93e05484715.png)
+
 In the dialog that follows, select "x64 Release".
 ![image](https://user-images.githubusercontent.com/280879/219102017-a3ad25c2-2cf0-4c89-8586-b395fd00519e.png)
+
+Set the Configuration Type to Release:
+![image](https://user-images.githubusercontent.com/280879/219104322-3fd07da8-90f3-4c57-95c9-567a8fa19cc5.png)
+
 Then, scroll down to the "CMake variables and cache" section and click "Save and generate CMake cache to load variables" to populate the settings section.
 ![image](https://user-images.githubusercontent.com/280879/219102561-0669da3c-3f37-45f0-917b-375e6a99983a.png)
 
