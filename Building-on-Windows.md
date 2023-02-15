@@ -75,6 +75,23 @@ it will display something like this:
 
 That's it! You now have your own builds of FreeSpace Open.
 
+
+### Using Visual Studio's built-in cmake
+For several major revisions, Visual Studio has included its own cmake support. This is also supported by FSO.
+To use it, simply check out the code, then open the folder in VS. VS should detect the presence of cmake project files automatically and start generating a solution that it will then use, using default settings.
+To configure the solution according to your needs, navigate here:
+![image](https://user-images.githubusercontent.com/280879/219100953-35ec2a12-181a-43de-8bcf-57f9cd6e6360.png)
+
+This will open the cmake settings dialog, which will allow you to set all the options that the standalone cmake supports.
+It is recommended that you create configurations for at least debug and release builds, something that unfortunately you have to do manually; luckily, this is simple.
+
+In the settings dialog, click the "+" button to create a new configuration. 
+![image](https://user-images.githubusercontent.com/280879/219101879-3c1c2a3f-b61c-40a5-a654-a93e05484715.png)
+In the dialog that follows, select "x64 Release".
+![image](https://user-images.githubusercontent.com/280879/219102017-a3ad25c2-2cf0-4c89-8586-b395fd00519e.png)
+Then, scroll down to the "CMake variables and cache" section and click "Save and generate CMake cache to load variables" to populate the settings section.
+![image](https://user-images.githubusercontent.com/280879/219102561-0669da3c-3f37-45f0-917b-375e6a99983a.png)
+
 ## Additional Information
 
 ### Available variables to control the build
