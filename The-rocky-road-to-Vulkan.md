@@ -31,3 +31,14 @@ FSO's high-level render pipeline can be expressed in the following graph:
 ![image](https://user-images.githubusercontent.com/280879/222233615-498dc9e7-c15d-4559-80da-15ab4596d024.png)
 
 All of these steps are, at least theoretically, present and processed in every frame, regardless of game state. They are always present in this exact order: moving left to right, pixels written in an earlier step can be overwritten by a later one. This gives us a handy guide on how to structure draw commands issued by the engine's gameplay side; each of these pipeline steps can be seen as a single command buffer that can be filled, dispatched and processed. By restructuring our hardware abstraction layer to accommodate this new paradigm, we can likely already get some benefits on the OpenGL side, while at the same time actually simplifying the abstraction layer itself and making the render backend easier to use by developers not familiar with graphics programming, while simultaneously making it easier to write new implementations of the render interface due to the reduced amount of state tracking needed.
+
+# Scratchpad
+
+This is a place for notes and unorganized thoughts so that The E can fill them out later
+
+* each pipeline step consists of a series of elements
+* elements are specific to each pipeline step, but are self-contained units that include all state necessary to render them (i.e. for the 2D pipeline a bitmap, screen coordinates, transparency setting)
+* to process a pipeline step, the renderer processes all elements in a set order
+* pipeline processing may discard elements if they are found to be invisible
+* all render commands must include the pipeline step they are associated with 
+* command buffers are always present in three states: rendering, ready, preparing. gr_flip sets the preparing buffer to ready, discards the existing ready buffer, and starts a new preparing set
