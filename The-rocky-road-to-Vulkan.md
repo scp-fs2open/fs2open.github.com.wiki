@@ -42,3 +42,4 @@ This is a place for notes and unorganized thoughts so that The E can fill them o
 * pipeline processing may discard elements if they are found to be invisible
 * all render commands must include the pipeline step they are associated with 
 * command buffers are always present in three states: rendering, ready, preparing. gr_flip sets the preparing buffer to ready, discards the existing ready buffer, and starts a new preparing set
+* pipeline steps must be able to render their output to a render buffer that can be used by other steps in the pipeline. A one-frame lag is acceptable.
