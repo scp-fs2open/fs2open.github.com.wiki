@@ -32,6 +32,28 @@ FSO's high-level render pipeline can be expressed in the following graph:
 
 All of these steps are, at least theoretically, present and processed in every frame, regardless of game state. They are always present in this exact order: moving left to right, pixels written in an earlier step can be overwritten by a later one. This gives us a handy guide on how to structure draw commands issued by the engine's gameplay side; each of these pipeline steps can be seen as a single command buffer that can be filled, dispatched and processed. By restructuring our hardware abstraction layer to accommodate this new paradigm, we can likely already get some benefits on the OpenGL side, while at the same time actually simplifying the abstraction layer itself and making the render backend easier to use by developers not familiar with graphics programming, while simultaneously making it easier to write new implementations of the render interface due to the reduced amount of state tracking needed.
 
+## Guiding principles
+
+As with any large scale project, it is good to establish some core design principles early. So here's a set of them for this project.
+
+### Favour immutability
+As much as is feasible, data structures used and discussed here should be POD objects, with member data being immutable. If the underlying data changes, these objects should be recreated rather than changed.
+### Be cache-friendly
+In order to achieve high throughput in the render thread, all data processed in it should be laid out in a cache-friendly manner. The principles of [struct-of-arrays design](https://en.wikipedia.org/wiki/AoS_and_SoA) should apply throughout, and the use of polymorphism, virtual functions, and other OOP functionality should be reduced. 
+### Understandability beats technical prowess
+One of our perennial problems as a team is that the number of people able to work with and reason about the graphics subsystem is always much lower than we might want it to be. This creates a bottleneck that can hold up feature requests for very long periods. The new renderer should thus be designed in a manner that allows people not intimately familiar with graphics programming to make meaningful changes by breaking it down into components that can be easily composed into new functionality.
+
+## Diving deeper: Pipelines
+
+Wait, you might say. Pipelines plural? Why do we need more than one?  
+The answer, unsatisfying as it might be, is that language is imprecise. Pipeline is just a very good word for what these concepts represent (until we get to the point where what we put into a pipeline is not what we get out, it's a metaphor you know. Don't worry too much about it.), but yes, we are going to need more than one. 
+Each of the broad steps outlined in that diagram contains a number of known and unknown sub-steps that all need to be processed for the step as a whole to be complete. Known steps are those we know must always be completed. In the 3D rendering step, for example, we know that we need to sort all renderable geometry to minimize state changes or even merge steps together to build more efficient scenes that can be dispatched faster. But there are also _unknown_ render steps that are dependant on mod or player settings: If a mod uses render-to-texture to create a custom target view, this must all be processed before we render the main frame, in case the output of said RTT invocation is used to spice up the cockpit later on.
+This means that, in designing the render pipeline, we need to build each step in such a way that it can be composed together to create the final frame shown to the user. Thus, the first alteration to our pipeline diagram:
+![image](https://user-images.githubusercontent.com/280879/222524265-40f3e11d-5539-4e78-95a4-f9144b83124d.png)  
+*i've omitted the lighting step here due to it being intimately connected to the 3D step*
+
+
+
 # Scratchpad
 
 This is a place for notes and unorganized thoughts so that The E can fill them out later
