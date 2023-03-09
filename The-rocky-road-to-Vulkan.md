@@ -49,6 +49,7 @@ Wait, you might say. Pipelines plural? Why do we need more than one?
 The answer, unsatisfying as it might be, is that language is imprecise. Pipeline is just a very good word for what these concepts represent (until we get to the point where what we put into a pipeline is not what we get out, it's a metaphor you know. Don't worry too much about it.), but yes, we are going to need more than one. 
 Each of the broad steps outlined in that diagram contains a number of known and unknown sub-steps that all need to be processed for the step as a whole to be complete. Known steps are those we know must always be completed. In the 3D rendering step, for example, we know that we need to sort all renderable geometry to minimize state changes or even merge steps together to build more efficient scenes that can be dispatched faster. But there are also _unknown_ render steps that are dependant on mod or player settings: If a mod uses render-to-texture to create a custom target view, this must all be processed before we render the main frame, in case the output of said RTT invocation is used to spice up the cockpit later on.
 This means that, in designing the render pipeline, we need to build each step in such a way that it can be composed together to create the final frame shown to the user. Thus, the first alteration to our pipeline diagram:
+
 ![image](https://user-images.githubusercontent.com/280879/222524265-40f3e11d-5539-4e78-95a4-f9144b83124d.png)  
 *i've omitted the lighting step here due to it being intimately connected to the 3D step*
 
