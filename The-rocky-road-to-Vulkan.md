@@ -43,17 +43,21 @@ In order to achieve high throughput in the render thread, all data processed in 
 ### Understandability beats technical prowess
 One of our perennial problems as a team is that the number of people able to work with and reason about the graphics subsystem is always much lower than we might want it to be. This creates a bottleneck that can hold up feature requests for very long periods. The new renderer should thus be designed in a manner that allows people not intimately familiar with graphics programming to make meaningful changes by breaking it down into components that can be easily composed into new functionality.
 
-## Diving deeper: Pipelines
 
-Wait, you might say. Pipelines plural? Why do we need more than one?  
-The answer, unsatisfying as it might be, is that language is imprecise. Pipeline is just a very good word for what these concepts represent (until we get to the point where what we put into a pipeline is not what we get out, it's a metaphor you know. Don't worry too much about it.), but yes, we are going to need more than one. 
-Each of the broad steps outlined in that diagram contains a number of known and unknown sub-steps that all need to be processed for the step as a whole to be complete. Known steps are those we know must always be completed. In the 3D rendering step, for example, we know that we need to sort all renderable geometry to minimize state changes or even merge steps together to build more efficient scenes that can be dispatched faster. But there are also _unknown_ render steps that are dependant on mod or player settings: If a mod uses render-to-texture to create a custom target view, this must all be processed before we render the main frame, in case the output of said RTT invocation is used to spice up the cockpit later on.
-This means that, in designing the render pipeline, we need to build each step in such a way that it can be composed together to create the final frame shown to the user. Thus, the first alteration to our pipeline diagram:
+## Concept: Layers
 
-![image](https://user-images.githubusercontent.com/280879/222524265-40f3e11d-5539-4e78-95a4-f9144b83124d.png)  
-*i've omitted the lighting step here due to it being intimately connected to the 3D step*
+To achieve our goal of making the new graphics API composable, it is perhaps useful to borrow the concept of layers from (insert your favourite photo editing software here). Each layer has defined inputs and outputs, and configurable rules for how to compose its content into the final frame. As an example, a generic 2D layer only needs two functions, `drawImage` and `drawString`. Layering (as used in mainhalls) can be achieved either through implicit (i.e. by preserving the temporal order of `drawImage` calls) or explicit ordering (via a function parameter) or a combination of the two. In the standard render pipeline as described above, this layer forms the base that every other layer is then composited over through alpha blending.  
+The same layer can be repurposed to render the HUD: the difference would just be a matter of where in the final composite pipeline the layer is placed.
+Expressed as class diagrams, this would look roughly like this:  
+![image](https://user-images.githubusercontent.com/280879/228022038-5acafc0f-a289-4124-a70b-37a1e61e22d0.png)  
+This diagram is obviously incomplete and intended as a rough sketch of the interface that will be exposed to the rest of the code.
 
+## Concept: Pipelines
+Pipelines are the next step up from Layers. Each pipeline is composed of multiple layers and produces a single output at its end. That output will generally be a `RenderTarget` - meaning, a texture or collection of textures. All pipelines feed ultimately into a single master pipeline that is responsible for updating the screen.
 
+## Concept: RenderMan
+All pipelines and all ressources associated with them are under the purview of a single RenderManager class. This class is responsible for setting up a graphics context and offers functionality to upload textures, models, and whatever else is required to render a frame.  
+This includes managing the pipelines themselves: The way I envision this system, Pipelines are registered with the RenderManager, which will then create an execution graph to resolve render-to-texture functionality for example. When the engine begins a new frame, it notifies the RenderManager, which will initialize all registered pipelines. The engine then fills up the pipelines with whatever it wants to render this frame, then notifies RenderManager that the current frame is finished. RenderMan will then in turn expose the accumulated frame data to the render thread, which will grab said data when it's done processing the current frame.
 
 # Scratchpad
 
