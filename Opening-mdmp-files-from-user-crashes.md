@@ -6,6 +6,8 @@ Microsoft Visual Studio(Not MS Visual Studio Code) is capable of opening and rea
  * the .pdb symbols file for that executable
  * the actual .mdmp file.
 
+Extract or copy the exe, mdmp, and pdb to the same folder, and then open the mdmp in Visual Studio.  Visual Studio will then locate the crash and prompt for the source file where it occurred.
+
 # Getting .pdb symbols files.
 For personal test builds, the symbols file can only be obtained from the developer who created the build initially. For all SCP official builds the symbols are available at least temporarily, though nightlies may only be available for a limited amount of time. This is only verified for windows builds, as well.
 
